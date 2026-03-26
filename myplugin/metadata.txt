@@ -1,0 +1,21 @@
+[general]
+name=My Plugin
+qgisMinimumVersion=3.0
+qgisMaximumVersion=3.99
+description=Short description of what this plugin does.
+about=Longer description of the plugin, shown in the Plugin Manager.
+version=0.1.0
+author=Michael Lanini
+email=your.email@example.com
+license=MIT
+
+# Comma-separated tags
+tags=kadas
+
+homepage=https://github.com/your-org/your-plugin
+tracker=https://github.com/your-org/your-plugin/issues
+repository=https://github.com/your-org/your-plugin
+
+icon=resources/icon.svg
+experimental=False
+deprecated=False
