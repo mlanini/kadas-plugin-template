@@ -7,7 +7,7 @@ A minimal template for creating Python plugins for [KADAS Albireo 2](https://git
 ### 1. Clone the template
 
 ```bash
-git clone https://github.com/your-org/kadas-plugin-template.git my-plugin
+git clone https://github.com/mlanini/kadas-plugin-template.git my-plugin
 cd my-plugin
 ```
 
