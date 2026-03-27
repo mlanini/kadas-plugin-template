@@ -121,4 +121,4 @@ Available tabs: `ANALYSIS_TAB`, `GPS_TAB`, `VIEW_TAB`, `DRAW_TAB`, `MSS_TAB`.
 
 ## License
 
-GPL-2.0 — see [LICENSE.txt](LICENSE.txt).
+MIT Licence — see [LICENSE.txt](LICENSE.txt).
